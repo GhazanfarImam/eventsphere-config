@@ -5,6 +5,7 @@ server:
 spring:
   application:
     name: venue-service
+    test-property: config-refreshed
 
   datasource:
     url: jdbc:postgresql://localhost:5432/EventSphere
