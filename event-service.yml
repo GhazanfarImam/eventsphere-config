@@ -31,3 +31,10 @@ eureka:
 resource:
   service:
     url: http://localhost:8336
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,refresh
+    
